@@ -12,7 +12,7 @@ export default function Header(){
           <li><a href="">Help</a></li>
         </ul>
         <div>
-          <a href="#">Sing in</a>
+          <a href="/sahifa">Sing in</a>
           <button>Sing Up</button>
         </div>
       </nav>

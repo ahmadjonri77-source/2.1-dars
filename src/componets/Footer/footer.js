@@ -3,15 +3,15 @@ export default function Footer() {
     return (
         <footer>
             <div class="foot">
-                <a href="#"><img src="./images/Logo.svg" alt="" /></a>
+                <a href="/sahifa"><img src="./images/Logo.svg" alt="" /></a>
                 <p>
                     <span>LaslesVPN</span> is a private virtual network that has unique features and
                     has high security.
                 </p>
                 <div className='footicon'>
-                    <img src='./images/Facebook.svg'></img>
-                    <img src='./images/Twitter.svg' ></img>
-                    <img src='./images/Instagram.svg' ></img>
+                    <img src='./images/Facebook.svg' alt="Logo"></img>
+                    <img src='./images/Twitter.svg' alt="Logo" ></img>
+                    <img src='./images/Instagram.svg' alt="Logo" ></img>
                 </div>
                 <ul>
                     <li>Product</li>
